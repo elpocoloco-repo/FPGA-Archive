@@ -1,0 +1,90 @@
+<misterromdescription>
+    <name>Turbo Out Run (Out Run upgrade) (FD1094 317-0118)</name>
+    <setname>toutrun</setname>
+    <rbf>jtoutrun</rbf>
+    <mameversion>0243</mameversion>
+    <year>1989</year>
+    <manufacturer>Sega</manufacturer>
+    <players>1</players>
+    <joystick/>
+    <rotation>horizontal</rotation>
+    <region>World</region>
+    <rom index="0" zip="toutrun.zip" md5="None">
+        <part>
+            04 02 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00
+        </part>
+        <interleave output="16">
+            <part name="epr-12512.118" crc="f90372ad" map="01"/>
+            <part name="epr-12513.133" crc="ae8835a5" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="epr-12514.117" crc="5539e9c3" map="01"/>
+            <part name="epr-12515.132" crc="1f047df4" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="epr-12292.116" crc="51d98af0" map="01"/>
+            <part name="epr-12293.131" crc="f4321eea" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="opr-12294.58" crc="27cdcfd3" map="01"/>
+            <part name="opr-12295.76" crc="d43a3a84" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="opr-12296.57" crc="0a513671" map="01"/>
+            <part name="opr-12297.75" crc="1d9b5677" map="10"/>
+        </interleave>
+        <part repeat="0x20000"> FF</part>
+        <part name="epr-12300.88" crc="e8ff7011"/>
+        <part name="opr-12301.66" crc="6e78ad15"/>
+        <part name="opr-12302.67" crc="e72928af"/>
+        <part name="opr-12303.68" crc="8384205c"/>
+        <part name="opr-12304.69" crc="e1762ac3"/>
+        <part name="opr-12305.70" crc="ba9ce677"/>
+        <part name="opr-12306.71" crc="e49249fd"/>
+        <interleave output="32">
+            <part name="opr-12323.102" crc="4de43a6f" map="0001"/>
+            <part name="opr-12324.103" crc="24607a55" map="0010"/>
+            <part name="opr-12325.104" crc="1405137a" map="0100"/>
+            <part name="opr-12325.104" crc="1405137a" map="1000"/>
+        </interleave>
+        <interleave output="32">
+            <part name="mpr-12336.9" crc="dda465c7" map="0001"/>
+            <part name="mpr-12337.10" crc="828233d1" map="0010"/>
+            <part name="mpr-12338.11" crc="46b4b5f4" map="0100"/>
+            <part name="mpr-12339.12" crc="0d7e3bab" map="1000"/>
+        </interleave>
+        <interleave output="32">
+            <part name="mpr-12364.13" crc="a4b83e65" map="0001"/>
+            <part name="mpr-12365.14" crc="4a80b2a9" map="0010"/>
+            <part name="mpr-12366.15" crc="385cb3ab" map="0100"/>
+            <part name="mpr-12367.16" crc="4930254a" map="1000"/>
+        </interleave>
+        <interleave output="16">
+            <part name="epr-12299.47" crc="fc9bc41b" map="01" length="0x4000"/>
+            <part name="epr-12299.47" crc="fc9bc41b" map="10" length="0x4000" offset="0x4000"/>
+        </interleave>
+        <interleave output="16">
+            <part name="epr-12298.11" crc="fc9bc41b" map="10" length="0x4000"/>
+            <part name="epr-12298.11" crc="fc9bc41b" map="01" length="0x4000" offset="0x4000"/>
+        </interleave>
+        <part repeat="0x18000"> FF</part>
+        <part name="317-0118.key" crc="083d7d56"/>
+    </rom>
+    <nvram index="2" size="12288"/>
+    <rom index="1">
+        <part>00</part>
+    </rom>
+    <switches page_id="1" page_name="Switches" base="16" default="ff,d9">
+        <!-- COINAGE -->
+        <dip name="Coin A" bits="0,3" ids="Free Play or 1/1,1/1 2/3,1/1 4/5,1/1 5/6,2/1 4/3,2/1 5/3 6/4,2/3,4/1,3/1,2/1,1/6,1/5,1/4,1/3,1/2,1/1"/>
+        <dip name="Coin B" bits="4,7" ids="Free Play or 1/1,1/1 2/3,1/1 4/5,1/1 5/6,2/1 4/3,2/1 5/3 6/4,2/3,4/1,3/1,2/1,1/6,1/5,1/4,1/3,1/2,1/1"/>
+        <!-- DSW -->
+        <dip name="Cabinet" bits="8,9" ids="Cockpit,Mini Up,Cockpit Conversion,Moving"/>
+        <dip name="Demo Sounds" bits="10" ids="On,Off"/>
+        <dip name="Turbo" bits="11" ids="Use Start Button,Use Turbo Shifter"/>
+        <dip name="Credits" bits="12,13" ids="2 to Start/2 to Continue,1 to Start/1 to Continue,3 to Start/2 to Continue,2 to Start/1 to Continue"/>
+        <dip name="Difficulty" bits="14,15" ids="Hardest,Hard,Easy,Normal"/>
+    </switches>
+    <buttons names="Accelerate,Brake,Gear (Low / High),Nitro,Start,Coin,Core credits" default="Y,X,B,A,Start,Select,-" count="4"/>
+</misterromdescription>
