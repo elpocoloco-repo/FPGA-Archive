@@ -1,0 +1,174 @@
+<misterromdescription>
+	<name>Road Runner (rev 2)</name>
+	<mameversion>0254</mameversion>
+	<setname>roadrunn</setname>
+	<mratimestamp>20230303000000</mratimestamp>
+	<year>1985</year>
+	<manufacturer>Atari Games</manufacturer>
+	<category>Arcade</category>
+	<rotation>horizontal</rotation>
+	<rbf>atarisys1</rbf>
+	<mameinfo parent="atarisy1" cpp="atarisy1" input="atarisy1"/>
+	<display type="raster" rotate="0"/>
+	<buttons default="A,Start,Select" names="Hop,-,-,-,-,-,Start,Coin,P2 Start,-"></buttons>
+
+	<!-- Slapstic type -->
+	<rom index="1">
+		<part>6C</part>
+	</rom>
+
+	<rom index="0" zip="roadrunn.zip|atarisy1.zip" md5="none">
+		<!-- MiST planar layout: each ROM file is contiguous; as1_memsys re-interleaves -->
+		<!-- 0x000000 GFX bank 0 plane 0 -->
+		<part repeat="524288">FF</part>
+		<!-- 0x080000 GFX bank 1 plane 0 -->
+		<part crc="26d9f29c" name="136040-101.4b"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x090000 GFX bank 1 plane 1 -->
+		<part crc="8aac0ba4" name="136040-107.9b"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x0A0000 GFX bank 1 plane 2 -->
+		<part crc="48b74c52" name="136040-113.4f"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x0B0000 GFX bank 1 plane 3 -->
+		<part crc="17a6510c" name="136040-119.9f"/>
+		<part repeat="294912">FF</part>
+		<!-- 0x100000 GFX bank 2 plane 0 -->
+		<part crc="ae88f54b" name="136040-102.3b"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x110000 GFX bank 2 plane 1 -->
+		<part crc="a2ac13d4" name="136040-108.8b"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x120000 GFX bank 2 plane 2 -->
+		<part crc="c91c3fcb" name="136040-114.3f"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x130000 GFX bank 2 plane 3 -->
+		<part crc="42d25859" name="136040-120.8f"/>
+		<part repeat="294912">FF</part>
+		<!-- 0x180000 GFX bank 3 plane 0 -->
+		<part crc="f2d7ef55" name="136040-103.2b"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x190000 GFX bank 3 plane 1 -->
+		<part crc="11a843dc" name="136040-109.7b"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x1A0000 GFX bank 3 plane 2 -->
+		<part crc="8b1fa5bc" name="136040-115.2f"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x1B0000 GFX bank 3 plane 3 -->
+		<part crc="ecf278f2" name="136040-121.7f"/>
+		<part repeat="294912">FF</part>
+		<!-- 0x200000 GFX bank 4 plane 0 -->
+		<part crc="0203d89c" name="136040-104.1b"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x210000 GFX bank 4 plane 1 -->
+		<part crc="64801601" name="136040-110.6b"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x220000 GFX bank 4 plane 2 -->
+		<part crc="52b23a36" name="136040-116.1f"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x230000 GFX bank 4 plane 3 -->
+		<part crc="b1137a9d" name="136040-122.6f"/>
+		<part repeat="294912">FF</part>
+		<!-- 0x280000 GFX bank 5 plane 0 -->
+		<part crc="398a36f8" name="136040-105.4d"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x290000 GFX bank 5 plane 1 -->
+		<part crc="f08b418b" name="136040-111.9d"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x2A0000 GFX bank 5 plane 2 -->
+		<part crc="c4394834" name="136040-117.2d"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x2B0000 GFX bank 5 plane 3 -->
+		<part crc="dafd3dbe" name="136040-123.7d"/>
+		<part repeat="294912">FF</part>
+		<!-- 0x300000 GFX bank 6 plane 0 -->
+		<part crc="36a77bc5" name="136040-106.3d"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x310000 GFX bank 6 plane 1 -->
+		<part crc="b6624f3c" name="136040-112.8d"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x320000 GFX bank 6 plane 2 -->
+		<part crc="f489a968" name="136040-118.1d"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x330000 GFX bank 6 plane 3 -->
+		<part crc="524d65f7" name="136040-124.6d"/>
+		<part repeat="819200">FF</part>
+		<!-- 0x400000 68K 0x00000 even bytes -->
+		<part crc="195c54ad" name="136032.114.j11"/>
+		<part repeat="16384">FF</part>
+		<!-- 0x408000 68K 0x00000 odd bytes -->
+		<part crc="7275b4dc" name="136032.115.j10"/>
+		<part repeat="16384">FF</part>
+		<!-- 0x410000 68K 0x10000 even bytes -->
+		<part crc="b66c629a" name="136040-228.11c"/>
+		<!-- 0x418000 68K 0x10000 odd bytes -->
+		<part crc="5638959f" name="136040-229.11a"/>
+		<!-- 0x420000 68K 0x20000 even bytes -->
+		<part crc="cd7956a3" name="136040-230.13c"/>
+		<!-- 0x428000 68K 0x20000 odd bytes -->
+		<part crc="722f2d3b" name="136040-231.13a"/>
+		<!-- 0x430000 68K 0x30000 even bytes -->
+		<part repeat="131072">FF</part>
+		<!-- 0x450000 68K 0x50000 even bytes -->
+		<part crc="18f431fe" name="136040-134.12c"/>
+		<!-- 0x458000 68K 0x50000 odd bytes -->
+		<part crc="cb06f9ab" name="136040-135.12a"/>
+		<!-- 0x460000 68K 0x60000 even bytes -->
+		<part crc="8050bce4" name="136040-136.14c"/>
+		<!-- 0x468000 68K 0x60000 odd bytes -->
+		<part crc="3372a5cf" name="136040-137.14a"/>
+		<!-- 0x470000 68K 0x70000 even bytes -->
+		<part crc="a83155ee" name="136040-138.16c"/>
+		<!-- 0x478000 68K 0x70000 odd bytes -->
+		<part crc="23aead1c" name="136040-139.16a"/>
+		<!-- 0x480000 SLAPSTIC even bytes -->
+		<part crc="d1464c88" name="136040-140.17c"/>
+		<!-- 0x484000 SLAPSTIC odd bytes -->
+		<part crc="f8f2acdf" name="136040-141.17a"/>
+		<!-- 0x488000 6502 ROM 0x4000-0xFFFF -->
+		<part repeat="16384">FF</part>
+		<part crc="62b9878e" name="136040-143.15e"/>
+		<part crc="6ef1b804" name="136040-144.17e"/>
+		<!-- 0x494000 alphanumerics ROM -->
+		<part crc="7a29dc07" name="136032.104.f5"/>
+		<part repeat="8192">FF</part>
+		<!-- 0x498000 colour / remap PROMs -->
+		<part crc="a9ca8795" name="136040-125.5a"/>
+		<part crc="1713c0cd" name="136040-126.7a"/>
+		<!-- 0x498400 EEPROM -->
+		<part>
+FF 00 14 00 14 00 00 00 14 00 00 00 00 00 14 2B
+E7 30 00 CF FF 2B 18 03 00 00 00 00 00 03 FF 00
+14 00 14 00 00 00 14 00 00 00 00 00 14 2B E7 30
+00 CF FF 2B 18 03 00 00 00 00 00 03 0A B5 45 00
+CD 25 9E 73 76 50 00 23 1E 90 8B 99 BA C2 00 B0
+1C F2 40 CC CA 00 18 42 34 68 FF 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 FF 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 FF 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 FF 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 FF 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 FF 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 FF 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 FF 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 FF 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF 00
+00 00 00 00 00 00 00 00 00 00 00 00 00 FF 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 FF 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+		</part>
+	</rom>
+</misterromdescription>

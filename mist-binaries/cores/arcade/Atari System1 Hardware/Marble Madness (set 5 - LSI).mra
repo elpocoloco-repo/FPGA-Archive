@@ -1,0 +1,114 @@
+<misterromdescription>
+	<name>Marble Madness (set 5 - LSI Cartridge)</name>
+	<mameversion>0254</mameversion>
+	<setname>marble5</setname>
+	<mratimestamp>20230303000000</mratimestamp>
+	<year>1984</year>
+	<manufacturer>Atari Games</manufacturer>
+	<category>Arcade</category>
+	<rotation>horizontal</rotation>
+	<rbf>atarisys1</rbf>
+	<mameinfo parent="atarisy1" cpp="atarisy1" input="atarisy1"/>
+	<display type="raster" rotate="0"/>
+	<buttons default="Start,Select" names="-,-,-,-,-,-,Start,Coin,P2 Start,-"></buttons>
+
+	<!-- Slapstic type -->
+	<rom index="1">
+		<part>67</part>
+	</rom>
+
+	<rom index="0" zip="marble.zip|atarisy1.zip" md5="none">
+		<!-- MiST planar layout: each ROM file is contiguous; as1_memsys re-interleaves -->
+		<!-- 0x000000 GFX bank 0 plane 0 -->
+		<part repeat="524288">FF</part>
+		<!-- 0x080000 GFX bank 1 plane 0 -->
+		<part crc="467208f4" name="136033.109"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x090000 GFX bank 1 plane 1 -->
+		<part crc="b883ec76" name="136033.110"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x0A0000 GFX bank 1 plane 2 -->
+		<part crc="c208bd5e" name="136033.111"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x0B0000 GFX bank 1 plane 3 -->
+		<part crc="042673d4" name="136033.112"/>
+		<part repeat="32768">FF</part>
+		<!-- 0x0C0000 GFX bank 1 plane 4 -->
+		<part crc="b390aef3" name="136033.113"/>
+		<part repeat="245760">FF</part>
+		<!-- 0x104000 GFX bank 2 plane 0 -->
+		<part crc="b6658f06" name="136033.149"/>
+		<part repeat="49152">FF</part>
+		<!-- 0x114000 GFX bank 2 plane 1 -->
+		<part crc="84ee1c80" name="136033.151"/>
+		<part repeat="49152">FF</part>
+		<!-- 0x124000 GFX bank 2 plane 2 -->
+		<part crc="daa02926" name="136033.153"/>
+		<part repeat="2981888">FF</part>
+		<!-- 0x400000 68K 0x00000 even bytes -->
+		<part crc="195c54ad" name="136032.114.j11"/>
+		<part repeat="16384">FF</part>
+		<!-- 0x408000 68K 0x00000 odd bytes -->
+		<part crc="7275b4dc" name="136032.115.j10"/>
+		<part repeat="16384">FF</part>
+		<!-- 0x410000 68K 0x10000 even bytes -->
+		<part crc="9395804d" name="136033.201"/>
+		<!-- 0x418000 68K 0x10000 odd bytes -->
+		<part crc="edd313f5" name="136033.202"/>
+		<!-- 0x420000 68K 0x20000 even bytes -->
+		<part crc="dafee7a2" name="136033.403"/>
+		<!-- 0x428000 68K 0x20000 odd bytes -->
+		<part crc="4d621731" name="136033.204"/>
+		<!-- 0x430000 68K 0x30000 even bytes -->
+		<part repeat="327680">FF</part>
+		<!-- 0x480000 SLAPSTIC even bytes -->
+		<part crc="f3b8745b" name="136033.107"/>
+		<!-- 0x484000 SLAPSTIC odd bytes -->
+		<part crc="e51eecaa" name="136033.108"/>
+		<!-- 0x488000 6502 ROM 0x4000-0xFFFF -->
+		<part repeat="16384">00</part>
+		<part crc="73fe2b46" name="136033.121"/>
+		<part crc="03bf65c3" name="136033.122"/>
+		<!-- 0x494000 alphanumerics ROM -->
+		<part crc="7a29dc07" name="136032.104.f5"/>
+		<part repeat="8192">FF</part>
+		<!-- 0x498000 colour / remap PROMs -->
+		<part crc="19f6e767" name="136033.119"/>
+		<part crc="2101b0ed" name="136033.118"/>
+		<!-- 0x498400 EEPROM -->
+		<part>
+FF 00 0C 00 0C 00 00 00 0C 00 00 00 00 00 0C 60
+FD 63 00 9C FF 60 02 01 00 00 00 00 00 01 FF 00
+0C 00 0C 00 00 00 0C 00 00 00 00 00 0C 60 FD 63
+00 9C FF 60 02 01 00 00 00 00 00 01 01 4A BF 00
+85 38 A4 12 EF D2 00 36 B0 84 3F E3 0F 2B 00 9D
+34 BC 2D 56 5C 00 32 C8 78 88 FF 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 FF 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 FF 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 FF 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 FF 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 FF 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 FF 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+		</part>
+	</rom>
+</misterromdescription>
