@@ -1,5 +1,27 @@
 For update your SiDi128 copy firmware_xxxxxx.upg to root sd card and rename it to firmware.upg, start yor SiDi128 and select in OSD upgrade firmware.
 
+## firmware_261108
+------------------
+- Toggle video modes in OSD core menu & system menu with F5 and F6 (retrofun)
+- Fix partial sector reads/write at the end of a file (affects .D64)
+- Sega Saturn support (tdelage)
+
+## firmware_261018
+------------------
+- user_io API allows to use multi-sector transfers.
+- Allow access to USB serial for all cores, configurable from mist.ini (rkrajc).
+- Add 'X' config string option for Toggle and Exit.
+- MegaCD support (tdelage)
+- FTP server support (tdelage)
+
+## firmware_260214
+------------------
+- Make the USB configuration descriptor Win11 friendly
+- Menu page plugin support (Manuel Teira)
+- Info menu support for cores (Manuel Teira)
+- Serial sink support (Manuel Teira)
+- 8BitDo M30 2.4G identification and some improvements to joystick setup menu (Eugene Azarov)
+
 ## firmware_250921
 ------------------
 - Enhance core_mod to 63 bits
