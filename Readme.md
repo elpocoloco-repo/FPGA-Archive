@@ -1,4 +1,4 @@
-FPGA Retro Gaming Preservation Archive
+### FPGA Retro Gaming Preservation Archive
 
 This repository is an independent, non-commercial preservation archive of FPGA bitstreams (RBF files) for retro-gaming platforms, including MiST, SiDi and SiDi128.
 Its purpose is to preserve historically released FPGA cores and ports that might otherwise become unavailable due to discontinued development, disappearing repositories or lost download links.
